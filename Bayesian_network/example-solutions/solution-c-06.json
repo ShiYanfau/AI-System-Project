@@ -1,0 +1,12 @@
+[
+    {
+        "type": "bloodtype",
+        "person": "Sasha",
+        "distribution": {
+            "O": 0.103448276,
+            "A": 0.896551724,
+            "B": 0.0,
+            "AB": 0.0
+        }
+    }
+]

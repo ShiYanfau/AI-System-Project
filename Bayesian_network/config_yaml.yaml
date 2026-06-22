@@ -1,0 +1,41 @@
+
+
+input_folder:
+  './example-problems'
+output_folder:
+  './example-solutions_sy'
+reference_folder:
+  './example-solutions'
+
+
+North Wumponia:
+  type: [0.5,0.25,0.25]
+South Wumponia:
+  type: [0.15,0.55,0.30]
+
+swap: [0.8,0.2] #falsh,true
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

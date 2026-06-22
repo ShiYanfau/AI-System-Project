@@ -1,0 +1,22 @@
+[
+    {
+        "type": "bloodtype",
+        "person": "Dana",
+        "distribution": {
+            "O": 0.045,
+            "A": 0.16875,
+            "B": 0.52875,
+            "AB": 0.2575
+        }
+    },
+    {
+        "type": "bloodtype",
+        "person": "Rory",
+        "distribution": {
+            "O": 0.0,
+            "A": 0.225,
+            "B": 0.425,
+            "AB": 0.35
+        }
+    }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "type": "bloodtype",
+    "person": "Prisha",
+    "distribution": {
+      "O": 0.05756579,
+      "A": 0.63815789,
+      "B": 0.09375,
+      "AB": 0.21052632
+    }
+  },
+  {
+    "type": "bloodtype",
+    "person": "Zeinab",
+    "distribution": {
+      "O": 0.05263158,
+      "A": 0.80263158,
+      "B": 0.02631579,
+      "AB": 0.11842105
+    }
+  }
+]

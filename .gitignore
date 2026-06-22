@@ -1,0 +1,12 @@
+datasets/
+*.h5
+*.hdf5
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.pt
+*.pth
+*.pkl
+*.jsonl

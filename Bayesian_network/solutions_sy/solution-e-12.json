@@ -1,0 +1,32 @@
+[
+  {
+    "type": "bloodtype",
+    "person": "Linda",
+    "distribution": {
+      "O": 0.08706522,
+      "A": 0.09415761,
+      "B": 0.66730978,
+      "AB": 0.15146739
+    }
+  },
+  {
+    "type": "bloodtype",
+    "person": "Jordan",
+    "distribution": {
+      "O": 0.0892663,
+      "A": 0.1079144,
+      "B": 0.64120245,
+      "AB": 0.16161685
+    }
+  },
+  {
+    "type": "bloodtype",
+    "person": "Prisha",
+    "distribution": {
+      "O": 0.08413043,
+      "A": 0.07581522,
+      "B": 0.70211957,
+      "AB": 0.13793478
+    }
+  }
+]

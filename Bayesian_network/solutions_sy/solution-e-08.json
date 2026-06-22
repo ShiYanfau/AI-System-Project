@@ -1,0 +1,22 @@
+[
+  {
+    "type": "bloodtype",
+    "person": "Zeinab",
+    "distribution": {
+      "O": 0.08768641,
+      "A": 0.41651043,
+      "B": 0.13400085,
+      "AB": 0.3618023
+    }
+  },
+  {
+    "type": "bloodtype",
+    "person": "Ira",
+    "distribution": {
+      "O": 0.0905049,
+      "A": 0.25544578,
+      "B": 0.36246325,
+      "AB": 0.29158607
+    }
+  }
+]

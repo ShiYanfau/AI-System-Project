@@ -1,0 +1,12 @@
+[
+  {
+    "type": "bloodtype",
+    "person": "Muhammed",
+    "distribution": {
+      "O": 0.07426271,
+      "A": 0.03713136,
+      "B": 0.77573728,
+      "AB": 0.11286864
+    }
+  }
+]

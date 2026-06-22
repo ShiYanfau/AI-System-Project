@@ -1,0 +1,22 @@
+[
+    {
+        "type": "bloodtype",
+        "person": "Mehmet",
+        "distribution": {
+            "O": 0.057142857,
+            "A": 0.75,
+            "B": 0.042857143,
+            "AB": 0.15
+        }
+    },
+    {
+        "type": "bloodtype",
+        "person": "Omar",
+        "distribution": {
+            "O": 0.057142857,
+            "A": 0.75,
+            "B": 0.042857143,
+            "AB": 0.15
+        }
+    }
+]

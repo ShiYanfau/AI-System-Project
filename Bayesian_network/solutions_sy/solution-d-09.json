@@ -1,0 +1,32 @@
+[
+  {
+    "type": "bloodtype",
+    "person": "Daniel",
+    "distribution": {
+      "O": 0.0,
+      "A": 0.0,
+      "B": 0.41666667,
+      "AB": 0.58333333
+    }
+  },
+  {
+    "type": "bloodtype",
+    "person": "Kim",
+    "distribution": {
+      "O": 0.0,
+      "A": 1.0,
+      "B": 0.0,
+      "AB": 0.0
+    }
+  },
+  {
+    "type": "bloodtype",
+    "person": "Linda",
+    "distribution": {
+      "O": 0.04166667,
+      "A": 0.45833333,
+      "B": 0.125,
+      "AB": 0.375
+    }
+  }
+]

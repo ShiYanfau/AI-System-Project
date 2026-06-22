@@ -1,0 +1,12 @@
+[
+    {
+        "type": "bloodtype",
+        "person": "Sam",
+        "distribution": {
+            "O": 0.074729957,
+            "A": 0.0,
+            "B": 0.925270043,
+            "AB": 0.0
+        }
+    }
+]

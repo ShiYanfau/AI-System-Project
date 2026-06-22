@@ -1,0 +1,12 @@
+[
+  {
+    "type": "bloodtype",
+    "person": "Calvin",
+    "distribution": {
+      "O": 0.02,
+      "A": 0.33333334,
+      "B": 0.22,
+      "AB": 0.42666667
+    }
+  }
+]

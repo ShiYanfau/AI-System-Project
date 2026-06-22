@@ -1,0 +1,12 @@
+[
+    {
+        "type": "bloodtype",
+        "person": "Ayansh",
+        "distribution": {
+            "O": 0.0125,
+            "A": 0.325,
+            "B": 0.2875,
+            "AB": 0.375
+        }
+    }
+]
